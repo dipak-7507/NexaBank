@@ -1,19 +1,23 @@
-# Environment secrets
-.env
-.env.*
-!.env.example
-
-# Java / Maven
-**/target/
+# Build output
+target/
+*.class
 
 # IDE
 .idea/
-*.iml
 .vscode/
+*.iml
+.LCK*
+*~
 
-# Logs
+# Secrets and local files, NEVER commit
+.env
 *.log
+tx.log
 
-# OS files
-.DS_Store
-Thumbs.db
+# Test request files and uploads
+*.json
+!package.json
+kyc-files/
+test.png
+effective-pom.xml
+**/kyc-files/
